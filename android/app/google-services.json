@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "575754944468",
+    "project_id": "capsule-timecapsule",
+    "storage_bucket": "capsule-timecapsule.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575754944468:android:bc2b45c47fd9cba7066041",
+        "android_client_info": {
+          "package_name": "com.example.capsule"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX0uZmZSCIB8iU-SuNiLxaZMpDdvXBPAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
